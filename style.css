@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* خلفية متحركة */
+.bg-effect {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255,255,255,0.05), transparent);
+    animation: move 10s infinite alternate;
+    z-index: -1;
+}
+
+@keyframes move {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
+
+/* الهيدر */
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #38bdf8;
+}
+
+/* تسجيل الدخول */
+.login-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 12px;
+    width: 260px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* زر */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    background: #38bdf8;
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+
+/* صورة الايفون */
+.iphone {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.iphone img {
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* التعليقات */
+.comments {
+    margin: 40px;
+}
+
+.comment {
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
